@@ -1,16 +1,16 @@
 class Scoot < Formula
   desc "Fast, <1 MB pure-static local AI agent CLI & TUI in pure Zig"
   homepage "https://github.com/scootship/scoot"
-  version "0.10.0"
+  version "0.10.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/scootship/scoot/releases/download/v0.10.0/scoot-v0.10.0-macos-arm64.tar.gz"
-      sha256 "75cf8fc78e285ec8329a8cf0d170d3e5633a96fb18e1a2601dffb3377d7a40b6"
+      url "https://github.com/scootship/scoot/releases/download/v0.10.1/scoot-v0.10.1-macos-arm64.tar.gz"
+      sha256 "b2a125d5b694c1b22172badaba130f09960f4a94df8916244c7698bb8c47e8d1"
     else
-      url "https://github.com/scootship/scoot/releases/download/v0.10.0/scoot-v0.10.0-macos-amd64.tar.gz"
-      sha256 "db33d24273ab66891fcac8922fa78f9830358935705c6440cce59119dfba689d"
+      url "https://github.com/scootship/scoot/releases/download/v0.10.1/scoot-v0.10.1-macos-amd64.tar.gz"
+      sha256 "ad531a7fa657ac1d3af035e398299d200eb6a9002ae38bb1fbc44996c252a744"
     end
   end
 
